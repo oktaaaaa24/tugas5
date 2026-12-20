@@ -1,10 +1,18 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
+<<<<<<< HEAD
 project(tugas6 LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "tugas6")
+=======
+project(navigas_routing LANGUAGES CXX)
+
+# The name of the executable created for the application. Change this to change
+# the on-disk name of your application.
+set(BINARY_NAME "navigas_routing")
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

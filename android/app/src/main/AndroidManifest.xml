@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="tugas6"
+=======
+        android:label="navigas_routing"
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

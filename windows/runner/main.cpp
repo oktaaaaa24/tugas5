@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"tugas6", origin, size)) {
+=======
+  if (!window.Create(L"navigas_routing", origin, size)) {
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

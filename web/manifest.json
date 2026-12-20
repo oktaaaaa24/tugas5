@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "tugas6",
     "short_name": "tugas6",
+=======
+    "name": "navigas_routing",
+    "short_name": "navigas_routing",
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

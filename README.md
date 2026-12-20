@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # tugas6
+=======
+# navigas_routing
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
 
 A new Flutter project.
 

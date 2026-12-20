@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "tugas6" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "tugas6" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "tugas6.exe" "\0"
             VALUE "ProductName", "tugas6" "\0"
+=======
+            VALUE "FileDescription", "navigas_routing" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "navigas_routing" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "navigas_routing.exe" "\0"
+            VALUE "ProductName", "navigas_routing" "\0"
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

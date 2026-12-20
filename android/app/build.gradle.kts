@@ -5,7 +5,11 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.tugas6"
+=======
+    namespace = "com.example.navigas_routing"
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -16,11 +20,22 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+<<<<<<< HEAD
         applicationId = "com.example.tugas6"
+=======
+        applicationId = "com.example.navigas_routing"
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
+<<<<<<< HEAD
+=======
+        // Uses the version code from pubspec.yaml. When using split APKs, 1000 * ABI_VERSION
+        // is added automatically by Flutter. (https://developer.android.com/studio/build/configure-apk-splits#configure-APK-versions)
+        // You can force using the value of versionCode by specifying the `-P force-version-code-ignoring-abi=true`
+        // flag during build.
+>>>>>>> 23535e93a177090bda7eaf37a4890020e8ee0b40
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
